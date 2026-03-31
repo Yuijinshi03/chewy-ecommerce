@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@source "../src/**/*.{js,jsx,ts,tsx}";
+
+:root {
+  --color-coral: #FF6B6B;
+  --color-dark: #111111;
+  --color-light: #F9F9F9;
+  --color-border: #E5E5E5;
+}
